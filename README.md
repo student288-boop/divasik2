@@ -10,4 +10,8 @@ public class HelloWorld {
 		System.out.printf("age = %d.  It's never too late to learn Java!" + System.lineSeparator(), age);
 	}
 }
-```
+```mermaid
+pie title Pets adopted by volunteers
+    "Dogs" : 386
+    "Cats" : 85
+    "Rats" : 15
